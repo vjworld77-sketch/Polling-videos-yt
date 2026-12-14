@@ -1,0 +1,6 @@
+{
+  "name": "Live Gaming Arena",
+  "description": "Live Gaming Arena native Android app featuring a 16:9 YouTube live TV player, 1st vs 2nd PK battle arena, Top 25 trending streams, coin voting, Go Live submission, UPI verification, and daily gaming blog updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

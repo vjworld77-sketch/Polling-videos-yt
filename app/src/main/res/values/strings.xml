@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Live Gaming Arena</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_subscription">Subscription</string>
+    <string name="nav_go_live">+ Go Live +</string>
+    <string name="nav_admin">Admin</string>
+    <string name="loading_live_stream">Loading Live Stream…</string>
+    <string name="next_video">Next Video</string>
+    <string name="share">Share</string>
+    <string name="advertise_with_us">Advertise With Us</string>
+    <string name="pk_battle_title">1ST VS 2ND PK BATTLE</string>
+    <string name="top_25_title">Top 25 Trending List</string>
+    <string name="waiting_queue_title">Waiting Queue</string>
+    <string name="latest_updates_title">Latest Daily Updates</string>
+    <string name="official_channels_title">Official Channels</string>
+    <string name="testimonials_title">Arena Highlights</string>
+    <string name="error_out_of_coins">Out of Coins.</string>
+    <string name="upi_id">ervijaykumar158-2@okaxis</string>
+    <string name="contact_email">humanbookservices@gmail.com</string>
+    <string name="exit_confirm_message">Press Back again to exit Live Gaming Arena</string>
+</resources>

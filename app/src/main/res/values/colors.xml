@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="arena_background">#FFF0F9FF</color>
+    <color name="arena_surface">#FFFFFFFF</color>
+    <color name="arena_gold">#FFD97706</color>
+</resources>
